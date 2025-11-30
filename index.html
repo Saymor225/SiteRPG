@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/styles.css"/>
+    <link rel="stylesheet" href="src/styles/header.css"/>
+    <link rel="stylesheet" href="src/styles/home.css"/>
+    <link rel="stylesheet" href="src/styles/menu.css"/>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Landing pager</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+                <i class="fa-solid fa-dice-d20" id="nav_logo"> RollDice</i>
+
+                <ul id="nav_list">
+                    <li class="nav-item active">
+                        <a href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#jogos"> Jogos </a>
+                    </li>
+                    <li class="nav-item">
+                            <a href="#testimonial">Avaliações</a>
+                    </li>
+                </ul>
+                <button class="btn-default">
+                    Jogue
+                </button>
+                <button id="mobile_btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </nav>
+                <div id="mobile_menu">
+                    
+                <ul id="mobile_nav_list">
+                    <li class="nav-item">
+                        <a href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#jogos"> Jogos </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonial">Avaliações</a>
+                    </li>
+                </ul>
+                 <button class="btn-default">
+                    Jogue
+                </button>
+            </div>
+    </header>
+    <main id="content">
+        <section id="home">
+            <div class ="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    <span>Jogue</span>
+                    quando quiser!
+                </h1>
+                    <p class="description">
+                        Procure jogos online para seu grupo de amigos.
+                    </p>
+
+                    <div id="cta_buttons">
+                        <a href = "#" class="btn-default">
+                            Ver catálogo</a>
+                        <a href= "tel:+551953463563" id="phone_button">
+                            <button class="btn-default">
+                                <i class="fa-solid fa-phone"></i>
+                                
+                            </button>
+                            (55) 19 95346-3563
+                        </a>
+                    </div>
+
+                    <div class="social-media-buttons">
+                        <a href="">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                         <a href="">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                         <a href="">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                    </div>
+
+                </div>
+                <div id="banner">
+                    
+                    <img src="src/image/vecteezy_rpg-board-game-setup-featuring-colorful-dice-and-a-detailed_55928454.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section id="menu">
+            <h2 class="section-title"> Jogos Disponiveis
+            </h2>
+            <h3 class="section-subtitle">Melhores jogos</h3>
+            <div id="games">
+            <div class="games">
+                <div class="games-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <img src = "src/image/ded.jpg" class="games-image" alt="">
+                <h3>D&D 5 edição</h3>
+                <span class="game-discription"> Jogo de Fantasia Medieval
+                </span>
+                <div class="game-rate">
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <span>(500+)</span>
+                </div>
+                <div class="game-price">
+                    <h4>R$ 120,00</h4>
+                    <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="games">
+                <div class="games-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <img src = "src/image/vampire.jpg" class="games-image" alt="">
+                <h3>Vampire the Mascarade</h3>
+                <span class="game-discription"> Jogo de Vampiros se Escondendo </br> na Noite
+                </span>
+                <div class="game-rate">
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <span>(200+)</span>
+                </div>
+                <div class="game-price">
+                    <h4>R$ 120,00</h4>
+                    <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="games">
+                <div class="games-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <img src = "src/image/cthullu.jpg" class="games-image" alt="">
+                <h3>Call of Cthullu</h3>
+                <span class="game-discription"> Mistério e Cultos sombrios
+                </span>
+                <div class="game-rate">
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <span>(500+)</span>
+                </div>
+                <div class="game-price">
+                    <h4>R$ 120,00</h4>
+                    <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="games">
+                <div class="games-heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <img src = "src/image/shadowrun.jpg" class="games-image" alt="">
+                <h3> Shadowrun</h3>
+                <span class="game-discription"> Jogo de Fantasia Cyberpunk
+                </span>
+                <div class="game-rate">
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <i class = "fa-solid fa-star"></i>
+                    <span>(500+)</span>
+                </div>
+                <div class="game-price">
+                    <h4>R$ 120,00</h4>
+                    <button class="btn-default">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                    </button>
+                </div>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
